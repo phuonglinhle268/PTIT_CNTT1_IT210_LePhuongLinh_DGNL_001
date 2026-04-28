@@ -24,7 +24,7 @@ public class Artwork {
 
     @Size(min = 5, max = 150, message = "Tiêu đề chỉ từ 5-150 kí tự")
     @NotBlank(message = "Tiêu đề không được để trống")
-    @Column(name = "title", length = 150)
+    @Column(name = "title")
     private String title;
 
     @NotBlank(message = "Tên tác giả không được để trống")

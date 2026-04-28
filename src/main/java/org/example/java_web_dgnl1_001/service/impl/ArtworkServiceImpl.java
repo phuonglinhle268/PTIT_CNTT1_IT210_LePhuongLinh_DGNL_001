@@ -19,8 +19,7 @@ public class ArtworkServiceImpl implements ArtworkService {
     public Page<Artwork> getAll(String keyword, Pageable pageable){
 
         if (keyword != null && !keyword.isEmpty()){
-            return repository
-                    .findByTitleContainingIgnoreCaseOrArtistContainingIgnoreCase
+            return repository.findByTitleContainingIgnoreCaseOrArtistContainingIgnoreCase
                             (keyword, keyword, pageable);
         }
         return repository.findAll(pageable);
